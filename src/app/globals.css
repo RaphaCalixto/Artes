@@ -1,0 +1,102 @@
+@import "tailwindcss";
+
+:root {
+  --ars-paper: #FAF6EE;
+  --ars-surface: rgba(255, 252, 246, 0.78);
+  --ars-ink: #1A1715;
+  --ars-ink-muted: #5A524B;
+  --ars-vermilion: #D94E28;
+  --ars-cobalt: #1E5A7A;
+  --ars-ochre: #B58428;
+  --ars-sakura: #B8426B;
+  --ars-sage: #2F6B55;
+  --ars-border: rgba(26, 23, 21, 0.12);
+  --ars-border-strong: rgba(26, 23, 21, 0.26);
+}
+
+@theme inline {
+  --color-paper: var(--ars-paper);
+  --color-ink: var(--ars-ink);
+  --color-ink-muted: var(--ars-ink-muted);
+  --color-vermilion: var(--ars-vermilion);
+  --color-cobalt: var(--ars-cobalt);
+  --color-ochre: var(--ars-ochre);
+  --font-display: var(--font-syne);
+  --font-serif: var(--font-cormorant);
+  --font-sans: var(--font-jakarta);
+  --font-mono: var(--font-mono);
+}
+
+html {
+  background-color: var(--ars-paper);
+  color: var(--ars-ink);
+  scroll-behavior: auto;
+}
+
+body {
+  background-color: transparent;
+  color: var(--ars-ink);
+  font-family: var(--font-jakarta), system-ui, sans-serif;
+  overflow-x: clip;
+}
+
+::selection {
+  background: var(--ars-vermilion);
+  color: #FAF6EE;
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F3ECE0;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(26, 23, 21, 0.25);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--ars-vermilion);
+}
+
+.ars-glass {
+  background: rgba(255, 251, 244, 0.78);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(26, 23, 21, 0.12);
+  box-shadow: 0 8px 28px -10px rgba(42, 32, 22, 0.12);
+}
+
+.ars-paper-card {
+  background: rgba(255, 252, 247, 0.82);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(26, 23, 21, 0.1);
+  box-shadow:
+    0 4px 10px -2px rgba(38, 28, 18, 0.06),
+    0 18px 34px -10px rgba(38, 28, 18, 0.1);
+}
+
+.ars-shadow {
+  box-shadow:
+    0 6px 14px -4px rgba(38, 28, 18, 0.08),
+    0 20px 42px -12px rgba(38, 28, 18, 0.14);
+}
+
+/* Soft watercolor section divider wash */
+.watercolor-section-wash {
+  position: relative;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
